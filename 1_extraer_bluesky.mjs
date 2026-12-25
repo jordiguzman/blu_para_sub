@@ -238,7 +238,7 @@ async function run() {
         const feedResponse = await agent.getAuthorFeed({
             actor: process.env.BSKY_HANDLE,
             filter: 'posts_with_replies',
-            limit: 30
+            limit: 100
         });
 
         const feedItems = feedResponse.data.feed;

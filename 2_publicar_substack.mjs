@@ -71,7 +71,7 @@ const HISTORY_FILE = path.join(__dirname, 'history.json');
         // ============================================================
         console.log("🔍 Abriendo el editor...");
         const composerSelector = 'div[class*="inlineComposer"]';
-        await page.waitForSelector(composerSelector, { visible: true, timeout: 8000 });
+        await page.waitForSelector(composerSelector, { visible: true, timeout: 25000 });
         await page.click(composerSelector);
         console.log("🖱️ ¡Editor abierto!");
 
