@@ -5,3 +5,18 @@ node_modules/
 vendor/
 chrome_profile/
 .bash_history
+
+# Archivos que el script genera mientras funciona (no se versionan)
+history.json
+attempts.json
+published.json
+posts_archive.json
+post.json
+thread.json
+feed.xml
+process.lock
+*.log
+logs/
+temp_media/
+debug_*.png
+*.bak
