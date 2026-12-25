@@ -4,3 +4,4 @@ config.php
 node_modules/
 vendor/
 chrome_profile/
+.bash_history
